@@ -1,0 +1,12 @@
+{
+  "name": "didara",
+  "description": "didara, die Unterrichtsplanung für Lehrkräfte, als Plugin für Claude.",
+  "owner": { "name": "didara" },
+  "plugins": [
+    {
+      "name": "didara",
+      "source": "./",
+      "description": "Unterrichtsplanung mit didara: kurze Abläufe für die Arbeit und der Konnektor zu deinen Daten."
+    }
+  ]
+}

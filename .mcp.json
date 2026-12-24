@@ -1,0 +1,5 @@
+{
+  "mcpServers": {
+    "didara": { "type": "http", "url": "https://didara.kalle.tech/api/mcp" }
+  }
+}

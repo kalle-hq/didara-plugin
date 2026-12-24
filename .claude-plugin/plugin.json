@@ -1,0 +1,22 @@
+{
+  "name": "didara",
+  "description": "Unterrichtsplanung mit didara: kurze Abläufe für die Arbeit und der Konnektor zu deinen Daten.",
+  "author": { "name": "didara" },
+  "homepage": "https://didara.kalle.tech",
+  "license": "LicenseRef-Proprietary",
+  "icon": "./.claude-plugin/icon.png",
+  "keywords": [
+    "Unterrichtsplanung",
+    "Lehrkräfte",
+    "Schule",
+    "Unterrichtsreihe",
+    "Stundenplanung",
+    "Arbeitsblatt",
+    "Klassenarbeit",
+    "Differenzierung",
+    "Referendariat"
+  ],
+  "privacyPolicyUrl": "https://didara.kalle.tech/datenschutz",
+  "supportUrl": "https://didara.kalle.tech/hilfe",
+  "termsOfServiceUrl": "https://didara.kalle.tech/agb"
+}
