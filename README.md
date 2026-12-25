@@ -1,38 +1,25 @@
-# didara für Claude
+# didara for Claude
 
-[didara](https://didara.kalle.tech) ist eine Unterrichtsplanung für Lehrkräfte in Deutschland: Lerngruppen, Unterrichtsreihen, Stunden, Arbeitsblätter, Tests und das Referendariat an einem Ort. Dieses Plugin bringt didara in Claude, damit du im Chat planst und alles Fertige direkt in deinem didara landet.
+> **Für Lehrkräfte:** Dieses Repository brauchst du nicht. Wie du didara mit Claude verbindest, steht auf [didara.kalle.tech/hilfe](https://didara.kalle.tech/hilfe).
 
-## Was das Plugin mitbringt
+[didara](https://didara.kalle.tech) is a lesson planning tool for teachers in Germany: learning groups, teaching units, lessons, worksheets, tests and teacher training in one place. This repository holds the source of its Claude plugin. With the plugin, teachers plan in the chat and the finished work is saved in their didara account. The plugin speaks German, like the teachers who use it.
 
-- **Skills:** Kurze Abläufe für Stunde, Reihe, Material, Test, Korrektur, Unterrichtsbesuch und mehr. Die Daten deiner Stunde, deine Regeln und die Kriterien für das Ergebnis liest Claude dabei aus deinem didara-Konto.
-- **Deine Arbeitsweise als Skill:** `mit-didara-arbeiten` sagt Claude, wie du mit didara arbeitest, etwa Fertiges gleich eintragen und gründlich recherchieren. Den gleichen Text findest du in didara unter „Konto“ › „Verbindungen“ zum Kopieren.
-- **Agenten:** Helfer, die eine Stunde aus Sicht des Prüfgremiums prüfen, ein Material so ansehen, wie es gedruckt wird, und nach einer Änderung die übrigen Stellen nachziehen.
-- **Den Konnektor:** die Verbindung zu deinen Daten in didara. Claude liest dort deine Reihen und Stunden und trägt ein, was ihr zusammen erarbeitet. Jede Änderung kannst du in didara unter „Konto“ › „Verbindungen“ › „Änderungen“ zurücknehmen.
+## What is inside
 
-## Was du brauchst
+- **Skills** (`skills/`): short workflows for planning lessons and units, creating material and tests, differentiation, project phases, podcasts, class visits and reviews. The lesson's data, the teacher's rules and the criteria for the result come from the teacher's didara account.
+- **Agents** (`agents/`): helpers that review a lesson from an examination board's point of view, look at material the way it prints, carry a change through to the places that depend on it, and read in the teacher's sources.
+- **Connector** (`.mcp.json`): didara's remote MCP server at `https://didara.kalle.tech/api/mcp`. Teachers sign in with OAuth; the plugin contains no keys.
 
-Ein didara-Konto, das freigeschaltet ist. Trag dich auf [didara.kalle.tech](https://didara.kalle.tech) ein; sobald dein Konto freigeschaltet ist, meldest du dich beim Verbinden des Konnektors damit an.
+## Data and access
 
-## Zum Ausprobieren
+The connector reads and writes only the didara account of the teacher who signed in. Every change made through it is listed in didara, where the teacher can undo it. Feedback is sent to didara only after the teacher agrees.
 
-- „Welche Reihen laufen gerade in didara, und was kommt als Nächstes?“
-- „Bereite mit didara die nächste Stunde meiner Reihe in der 7b vor. Zeig mir zuerst Ideen.“
-- „Erstelle in didara das Arbeitsblatt zu dieser Stunde, mit Aufgaben für jedes Niveau.“
+Using the plugin takes an approved didara account. New accounts start on a waiting list.
 
-## Installieren
+## Links
 
-- **Claude (Web, Desktop, Cowork):** Einstellungen › Plugins, didara suchen und hinzufügen. Danach im Plugin unter „Konnektoren“ didara verbinden und dich anmelden.
-- **Claude Code:** dieses Repository als Marktplatz hinzufügen und das Plugin installieren:
-
-  ```
-  /plugin marketplace add <dieses Repository>
-  /plugin install didara@didara
-  ```
-
-## Datenschutz und Kontakt
-
-Wie didara mit deinen Daten umgeht, steht in der [Datenschutzerklärung](https://didara.kalle.tech/datenschutz). Anleitung und Kontakt stehen auf der [Hilfe zum Konnektor](https://didara.kalle.tech/hilfe); dort steht auch, wie du eine Sicherheitslücke meldest. Den Betreiber nennt das [Impressum](https://didara.kalle.tech/impressum).
-
-## Lizenz
-
-Siehe [LICENSE](LICENSE).
+- [Help, support and reporting a vulnerability](https://didara.kalle.tech/hilfe) (German)
+- [Privacy policy](https://didara.kalle.tech/datenschutz) (German)
+- [Terms](https://didara.kalle.tech/agb) (German)
+- [Imprint](https://didara.kalle.tech/impressum) (German)
+- [License](LICENSE)
