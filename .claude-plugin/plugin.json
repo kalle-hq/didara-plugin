@@ -1,8 +1,8 @@
 {
-  "name": "didara",
-  "description": "Unterrichtsplanung mit didara: kurze Abläufe für die Arbeit und der Konnektor zu deinen Daten.",
-  "author": { "name": "didara" },
-  "homepage": "https://didara.kalle.tech",
+  "name": "toneka",
+  "description": "Unterrichtsplanung mit toneka: kurze Abläufe für die Arbeit und der Konnektor zu deinen Daten.",
+  "author": { "name": "toneka" },
+  "homepage": "https://toneka.de",
   "license": "LicenseRef-Proprietary",
   "icon": "./.claude-plugin/icon.png",
   "keywords": [
@@ -16,7 +16,7 @@
     "Differenzierung",
     "Referendariat"
   ],
-  "privacyPolicyUrl": "https://didara.kalle.tech/datenschutz",
-  "supportUrl": "https://didara.kalle.tech/hilfe",
-  "termsOfServiceUrl": "https://didara.kalle.tech/agb"
+  "privacyPolicyUrl": "https://toneka.de/datenschutz",
+  "supportUrl": "https://toneka.de/hilfe",
+  "termsOfServiceUrl": "https://toneka.de/agb"
 }

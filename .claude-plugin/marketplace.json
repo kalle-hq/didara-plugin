@@ -1,12 +1,12 @@
 {
-  "name": "didara",
-  "description": "didara, die Unterrichtsplanung für Lehrkräfte, als Plugin für Claude.",
-  "owner": { "name": "didara" },
+  "name": "toneka",
+  "description": "toneka, die Unterrichtsplanung für Lehrkräfte, als Plugin für Claude.",
+  "owner": { "name": "toneka" },
   "plugins": [
     {
-      "name": "didara",
+      "name": "toneka",
       "source": "./",
-      "description": "Unterrichtsplanung mit didara: kurze Abläufe für die Arbeit und der Konnektor zu deinen Daten."
+      "description": "Unterrichtsplanung mit toneka: kurze Abläufe für die Arbeit und der Konnektor zu deinen Daten."
     }
   ]
 }
